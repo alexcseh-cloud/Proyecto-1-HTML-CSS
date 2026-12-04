@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Alexandru Nitura">
+    <meta name="description" content="Portafolio personal de Alexandru Nitura, programador y deportista.">
+    
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect 
+    width='100' height='100' rx='20' fill='%23172b4d'/%3E%3Ctext x='50%25' y='55%25' font-size='38' font-family='Arial' font-weight='bold' 
+    fill='white' text-anchor='middle' dominant-baseline='middle'%3EAN%3C/text%3E%3C/svg%3E">
+
+    <Title>Portafolio personal de Alexandru Nitura</Title>
+</head>
+<body>
+    <!--Navegación-->
+    <header class="header">
+        <a class="skip-link" href="#contenido">Saltar al contenido</a>
+        <div class="container nav-container">
+            <a href="#inicio" class="logo" aria-label="Ir al inicio"> A.N.</a>
+            <nav aria-label="Navegación">
+                <ul class="nav-links">
+                    <li><a href="#quien-soy">Quién soy?</a></li>
+                    <li><a href="#que-me-define">Qué me define?</a></li>
+                    <li><a href="#proyectos">Mis proyectos</a></li>
+                    <li><a href="#contacto">Contáctame</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main id="contenido">
+        <!--Principal-->
+        <section class="hero" id="inicio">
+            <div class="container hero-content">
+                <p class="eyebrow">Bienvenido a mi portafolio</p>
+                <h1>Hola, soy Alexandru Nitura</h1>
+                <h2>Tecnología, deporte y juegos de rol.</h2>
+                <p>Soy muy sociable, me encanta entrenar y aprender nuevas cosas sobre la tecnología.</p>
+                
+                <div class="hero-buttons">
+                    <a href="#proyectos" class="btn btn-primary">Ver mis proyectos</a>
+                    <a href="#contacto" class="btn btn-outline">Contacta conmigo</a>
+                </div>
+                <div class="hero-image">
+                    <img src="imágenes/foto yo.jpeg" 
+                    alt="Retrato del autor del portafolio inclinado sobre una señal de tráfico">
+                </div>
+            </div>
+        </section>
+        <!--Quién soy?-->
+        <section class="bio" id="quien-soy">
+            <div class="container">
+                <h2>Conóceme</h2>
+                <div class="sobre-mi">
+                    <h3>¿Quién soy?</h3>
+                    <p>Soy Alexandru Nitura, un chico muy curioso que le gusta aprender y entrenar mucho,
+                    mi pasión es la informática y los deportes de combate como el boxeo o el K1 los cuales entreno 
+                    3 veces por semana desde los últimos 4 años.</p>
+                            
+                    <p>En mis ratos libres cuando no estoy haciendo ninguna de esas dos cosas me dedico a
+                    hacer campañas de dragones y mazmorras para jugar con mis amigos ya me he leído las guías 
+                    de personajes y monstruos.</p>
+                </div>
+            </div>
+        </section>
+        <!--Habilidades-->
+        <section class="skill" id="que-me-define">
+            <div class="container">
+                <p class="eyebrow">Mis habilidades</p>
+                <h2>¿Qué me define?</h2>
+                <div class="skill-grid">
+                    <article class="skill-card">
+                        <span class="skill-icon">🥊</span>
+                        <h3>Disciplina</h3>
+                        <p>Constancia y resiliencia en mi vida diaria.</p>
+                    </article>
+                    <article class="skill-card">
+                        <span class="skill-icon">🧠</span>
+                        <h3>Pensamiento lógico</h3>
+                        <p>Resolución de problemas y habilidad crítica.</p>
+                    </article>
+                    <article class="skill-card">
+                        <span class="skill-icon">⚔️</span>
+                        <h3>Mi magia es no rendirme</h3>
+                        <p>Por más que me dificulten el camino, no pararé.</p>
+                    </article>
+                    <article class="skill-card">
+                        <span class="skill-icon">🗣️</span>
+                        <h3>Habilidades sociales</h3>
+                        <p>Me encanta hablar con la gente y siempre hago muchos amigos.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <!--Proyectos-->
+        <section class="proyecto" id="proyectos">
+            <div class="container">
+                <p class="eyebrow">Mis intereses</p>
+                <h2>Proyectos</h2>
+                <p class="section-description">Estas son algunas de las coasas que hago en mi tiempo libre;</p>
+                <article class="project-card">
+                    <img src="imágenes/foto boxeo.jpeg" alt="Retrato del autor y un amigo con Santa Claus en un gimnasio de boxeo"
+                    loading="lazy">
+                    <div class="project-info">
+                        <span class="project-number">01 - Deporte</span>
+                        <h3>Boxeo</h3>
+
+                        <p>El boxeo es uno de los artes marciales que más he entrenado
+                        a lo largo de mi vida, me encanta practicarlo.</p>
+                        <div class="tags">
+                            <span>Disciplina</span>
+                            <span>Deporte</span>
+                        </div>
+                        </div>
+                </article>
+                <article class="project-card">
+                    <img src="imágenes/foto tec.jpeg" alt="Terminal de linux mostrando características de software y hardware de la máquina"
+                    loading="lazy">
+
+                    <div class="project-info">
+                        <span class="project-number">02 - Tecnología</span>
+                        <h3>Programación</h3>
+
+                        <p>Me gusta mucho estudiar el software de las máquinas, especialmente
+                        los sistemas de GNU/Linux los cuales me apasionan.</p>
+                        <div class="tags">
+                            <span>Lógica</span>
+                            <span>Código</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <img src="imágenes/foto arduino.jpeg" alt="Componentes de Arduino"
+                    loading="lazy">
+                    <div class="project-info">
+                        <span class="project-number">03 - Electrónica</span>
+                        <h3>Arduino</h3>
+
+                        <p>Me gusta experimentar con Arduino y hacer 
+                        proyectos en mis ratos libres para en un futuro
+                        ser un experto en hardware.</p>
+                        <div class="tags">
+                            <span>Electrónica</span>
+                            <span>Arduino</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <img src="imágenes/foto d&d.jpeg" alt="Mesa con dados, un mapa y fichas de personaje características de un juego de rol"
+                    loading="lazy">
+                    <div class="project-info">
+                            <span class="project-number">04 - D&D</span>
+                            <h3>Dragones y mazmorras</h3>
+
+                        <p>Soy máster de D&D y hago campañas para dos grupos diferentes de amigos,
+                        de vez en cuando soy también jugador y uso clases como el bárbaro o el guerrero.</p>
+                        <div class="tags">
+                            <span>Juego de rol</span>
+                            <span>Creatividad</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <!--Contacto-->
+        <section class="contact" id="contacto">
+            <div class="container">
+                <p class="eyebrow">Hablemos</p>
+                <h2>Contacta conmigo</h2>
+                <p class="section-description">Si quieres saber más sobre mí o mis proyectos, escríbeme.</p>
+
+                <form class="contact-form" action="#" method="post">
+                    <div class="form-group">
+                        <label for="nombre">Nombre</label>
+                        <input type="text" name="nombre" id="nombre" placeholder="Escribe tu nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">email</label>
+                        <input type="text" name="email" id="email" placeholder="Escribe tu correo" required>
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea name="mensaje" id="mensaje" rows="6" placeholder="Escribe tu mensaje..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Enviar</button>
+                </form>
+            </div>
+        </section>
+    </main>
+    <!--redes sociales y copyright-->
+    <footer class="footer">
+        <div class="container">
+            <a href="#inicio" class="logo">A.N.</a>
+            <p>No puedes crear nada sin perder algo por ello, es la ley del intercambio equivalente.</p>
+        </div>
+        <div class="social-links">
+                <a href="https://www.instagram.com/_aleex.a08/" target="_blank"
+                   rel="noopener noreferrer">Instagram</a>
+                <a href="https://github.com/alexcseh-cloud" target="_blank"
+                   rel="noopener noreferrer">GitHub</a>
+            </div>
+            <p class="copyright">2026 Alexandru Nitura. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+</body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
